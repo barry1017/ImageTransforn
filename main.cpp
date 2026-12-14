@@ -1,11 +1,10 @@
-#include "imagetransform.h"
-
+﻿#include "imageprocessor.h"
 #include <QApplication>
 
 int main(int argc, char *argv[])
 {
     QApplication a(argc, argv);
-    ImageTransform w;
+    ImageProcessor w;
     w.show();
-    return QApplication::exec();
+    return a.exec();
 }
